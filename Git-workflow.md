@@ -54,6 +54,6 @@ Recordatorio: Antes de comenzar a trabajar en cada ticket, crear una nueva rama 
 
 Leer mas en:
 
-** https://rogerdudler.github.io/git-guide/index.es.html**
+**https://rogerdudler.github.io/git-guide/index.es.html**
 
-** https://git-scm.com/book/es/v1/Empezando-Acerca-del-control-de-versiones**
+**https://git-scm.com/book/es/v1/Empezando-Acerca-del-control-de-versiones**
