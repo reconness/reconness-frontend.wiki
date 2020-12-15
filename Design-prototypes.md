@@ -1,3 +1,3 @@
-* Agentes: AdobeXD link: https://xd.adobe.com/view/0d5c8218-e5b6-4b56-7dbb-ed1095c4b021-7b6d/grid
+* Agents: AdobeXD link: https://xd.adobe.com/view/0d5c8218-e5b6-4b56-7dbb-ed1095c4b021-7b6d/grid
 * Targets: AdobeXD link: https://xd.adobe.com/view/9e2da44a-236e-4c70-5d6a-3d079c4c720d-e81c/grid
 * Pipelines: https://xd.adobe.com/view/0b44e869-b25a-4a02-6fb4-494b36abdd91-7d75/grid
