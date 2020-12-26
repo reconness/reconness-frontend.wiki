@@ -22,3 +22,5 @@ Bigger
 `background: var(--solid-naranja) 0% 0% no-repeat padding-box;`
 `background: #FF8650 0% 0% no-repeat padding-box;`
 
+## CSS Home - Target
+[Home - Target.zip](https://github.com/reconness/reconness-frontend/files/5743506/Home.-.Target.zip)
