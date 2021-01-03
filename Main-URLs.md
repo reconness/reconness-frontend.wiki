@@ -4,10 +4,16 @@
 * Targets: AdobeXD link: https://xd.adobe.com/view/9e2da44a-236e-4c70-5d6a-3d079c4c720d-e81c/grid
 * Pipelines: https://xd.adobe.com/view/0b44e869-b25a-4a02-6fb4-494b36abdd91-7d75/grid
 
-## Url version 1
+## Version 1
 
 http://167.71.91.117
 
 User: gorums
 
 Pass: gorums123456
+
+## Version 2
+http://134.209.46.128/
+
+# Libraries and modules
+**Charts**: https://apexcharts.com/docs/vue-charts/
