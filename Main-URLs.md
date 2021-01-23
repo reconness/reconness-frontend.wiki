@@ -12,6 +12,8 @@ User: gorums
 
 Pass: gorums123456
 
+**Documentation**: https://docs.reconness.com/getting-started/quick-start
+
 ## Version 2
 http://134.209.46.128/
 
