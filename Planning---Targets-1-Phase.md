@@ -5,7 +5,8 @@
 
 **Payment date**: February 22, 2021
 
-- **After every deployment, client will check the functionalities and will give feedback in a weekly basis manner.**
+
+**After every deployment, client will check the functionalities and will give feedback in a weekly basis manner.**
 
 
 # Planning
