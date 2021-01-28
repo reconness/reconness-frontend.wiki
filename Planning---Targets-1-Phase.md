@@ -32,6 +32,9 @@
 6. Target List: Mosaic view - https://github.com/reconness/reconness-frontend/issues/45
 7. Target List: List view - https://github.com/reconness/reconness-frontend/issues/46
 8. Create target - https://github.com/reconness/reconness-frontend/issues/47
+9. Category tags component in Reference and Resources section, Home page - https://github.com/reconness/reconness-frontend/issues/84
+10. References and Resources: A new entry appear in the list, with missing data and category input is not empty - https://github.com/reconness/reconness-frontend/issues/94
+11. Feedbacks in PR - https://github.com/reconness/reconness-frontend/issues/96
 
 ## Week 3: February 3 - 9, 2021
 **Delivery date**: February 9, 2021
@@ -45,9 +48,7 @@
 6. Target details page - https://github.com/reconness/reconness-frontend/issues/49
 7. Comments in target details page - https://github.com/reconness/reconness-frontend/issues/51
 8. Root domains section in target details page - https://github.com/reconness/reconness-frontend/issues/52
-9. Category tags component in Reference and Resources section, Home page - https://github.com/reconness/reconness-frontend/issues/84
-10. References and Resources: A new entry appear in the list, with missing data and category input is not empty - https://github.com/reconness/reconness-frontend/issues/94
-11. Feedbacks in PR - https://github.com/reconness/reconness-frontend/issues/96
+
 
 ## Week 4: February 10 - 16, 2021
 **Delivery date**: February 16, 2021
