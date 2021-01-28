@@ -48,6 +48,7 @@
 6. Target details page - https://github.com/reconness/reconness-frontend/issues/49
 7. Comments in target details page - https://github.com/reconness/reconness-frontend/issues/51
 8. Root domains section in target details page - https://github.com/reconness/reconness-frontend/issues/52
+9. After delete an agent, its data is populated in the New Agent popup - https://github.com/reconness/reconness-frontend/issues/97
 
 
 ## Week 4: February 10 - 16, 2021
