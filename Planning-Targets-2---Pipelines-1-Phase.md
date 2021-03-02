@@ -1,6 +1,6 @@
 # General Information
 
-**Goal**: Root domains details page. Subdomain details page. Pipelines list, create/delete a pipeline
+**Goal**: Root Domain Details page. Subdomain details page. Pipelines list, create/delete a pipeline
 
 **Start date**: March 1, 2021
 
@@ -15,7 +15,7 @@
 # Planning
 ## Week 1: March 1 - 9, 2021
 **Delivery date**: March 9, 2021
-**Goal**: Root domains details page.
+**Goal**: Root Domain Details page.
 
 ### Pre-planned Tickets
 
@@ -35,7 +35,7 @@ TBD
 
 ## Week 2: March 10 - 16, 2021
 **Delivery date**: March 16, 2021
-**Goal**: Root domains details page. Subdomain Details page
+**Goal**: Root Domain Details page. Subdomain Details page
 
 ### Pre-planned Tickets
 
