@@ -1,4 +1,7 @@
 # General Information
+
+**Goal**: Root domains details page. Subdomain details page. Pipelines list, create/delete a pipeline
+
 **Start date**: March 1, 2021
 
 **End date**: March 31, 2021
@@ -12,32 +15,61 @@
 # Planning
 ## Week 1: March 1 - 9, 2021
 **Delivery date**: March 9, 2021
+**Goal**: Root domains details page.
 
 ### Pre-planned Tickets
 
-1. Bug in Create/Edit Target popup #126
+1. Bug in Create/Edit Target popup - https://github.com/reconness/reconness-frontend/issues/126
+2. Error installing agent from Marketplace - https://github.com/reconness/reconness-frontend/issues/116
+3. Changes in Create/New Target popup - https://github.com/reconness/reconness-frontend/issues/125
+4. Actions after a success delete of a root domain - https://github.com/reconness/reconness-frontend/issues/115
+5. Subdomains list in root domain details page - https://github.com/reconness/reconness-frontend/issues/55
+6. Add subdomain - https://github.com/reconness/reconness-frontend/issues/56
+7. Delete subdomain in Root Domain Details page - https://github.com/reconness/reconness-frontend/issues/58
+8. Other actions in subdomains list - https://github.com/reconness/reconness-frontend/issues/134
+9. Update dependency apexcharts to v3.25.0 - https://github.com/reconness/reconness-frontend/issues/63
+10. Update dependency @vue/eslint-config-standard to v6 - https://github.com/reconness/reconness-frontend/issues/64
 
 ### Week 1 Planning and Execution
 TBD
 
 ## Week 2: March 10 - 16, 2021
 **Delivery date**: March 16, 2021
+**Goal**: Root domains details page. Subdomain Details page
 
 ### Pre-planned Tickets
 
-1. Bugs fixing
-2. Finish as much feedback tickets as possible, depending on the total amount of tickets of this type.
+1. Search and filter subdomains in root domain details page - https://github.com/reconness/reconness-frontend/issues/57
+2. Edit list in Root Domain Details page - https://github.com/reconness/reconness-frontend/issues/135
+3. Agents list in root domain details page - https://github.com/reconness/reconness-frontend/issues/61
+4. Subdomain details page - https://github.com/reconness/reconness-frontend/issues/59
+5. Breadcrumb in Target section - https://github.com/reconness/reconness-frontend/issues/54
+6. Comments in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/141
+7. Delete subdomain in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/133
+8. Update dependency node-sass to v5 - https://github.com/reconness/reconness-frontend/issues/75
+9. Update dependency bootstrap to v4.6.0 - https://github.com/reconness/reconness-frontend/issues/86
+10.Update dependency material-icons to v0.5.3 - https://github.com/reconness/reconness-frontend/issues/87
+11. Update dependency primevue to v3.2.4 - https://github.com/reconness/reconness-frontend/issues/92 
 
 ### Week 2 Planning and Execution
 TBD
 
 ## Week 3: March 17 - 23, 2021
 **Delivery date**: March 23, 2021
+**Goal**: Run agent in Root Domain Details page. Subdomain Details page
 
 ### Pre-planned Tickets
 
-1. Bugs fixing
-2. Finish as much feedback tickets as possible, depending on the total amount of tickets of this type.
+1. Bugs fixing (if possible)
+2. Run agent in root domain - https://github.com/reconness/reconness-frontend/issues/89
+3. Agents list in subdomain details page - https://github.com/reconness/reconness-frontend/issues/136
+4. Run Agent in Subdomains Details page - https://github.com/reconness/reconness-frontend/issues/138
+5. Services list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/139
+6. Directories list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/140
+7. Open ports list in Subdomains Details page - https://github.com/reconness/reconness-frontend/issues/137
+8. Update dependency vue3-apexcharts to v1.2.1 - https://github.com/reconness/reconness-frontend/issues/98
+9. Update dependency eslint to v7 - https://github.com/reconness/reconness-frontend/issues/74
+
 
 ### Week 3 Planning and Execution
 TBD
@@ -45,12 +77,19 @@ TBD
 
 ## Week 4: March 24 - 31, 2021
 **Delivery date**: March 31, 2021
+**Goal**: Pipelines list, create/delete a pipeline
 
 ### Pre-planned Tickets
 
-1. Finish any pending ticket
-2. Bugs fixing
-3. Finish as much feedback tickets as possible, depending on the total amount of tickets of this type.
+1. Bugs fixing (if possible)
+2. Pipelines list, mosaic view - https://github.com/reconness/reconness-frontend/issues/142
+3. Pipelines list, List view - https://github.com/reconness/reconness-frontend/issues/143
+4. Pipeline list: Sort by https://github.com/reconness/reconness-frontend/issues/155
+5. Delete multiple pipelines https://github.com/reconness/reconness-frontend/issues/156
+6. Create pipeline https://github.com/reconness/reconness-frontend/issues/144
+7. Create Pipeline: Settings https://github.com/reconness/reconness-frontend/issues/145
+8. Pipeline Settings https://github.com/reconness/reconness-frontend/issues/150
+9. Delete pipeline https://github.com/reconness/reconness-frontend/issues/157
 
 ### Week 4 Planning and Execution
 TBD
