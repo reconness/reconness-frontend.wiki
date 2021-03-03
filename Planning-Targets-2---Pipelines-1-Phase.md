@@ -14,7 +14,9 @@
 
 # Planning
 ## Week 1: March 1 - 9, 2021
+
 **Delivery date**: March 9, 2021
+
 **Goal**: Root Domain Details page.
 
 ### Pre-planned Tickets
@@ -31,7 +33,7 @@
 10. Update dependency @vue/eslint-config-standard to v6 - https://github.com/reconness/reconness-frontend/issues/64
 
 ### Week 1 Planning and Execution
-TBD
+[Targets - Pipeline - Week 1.docx](https://github.com/reconness/reconness-frontend/files/6073528/Targets.-.Pipeline.-.Week.1.docx)
 
 ## Week 2: March 10 - 16, 2021
 **Delivery date**: March 16, 2021
@@ -55,7 +57,9 @@ TBD
 TBD
 
 ## Week 3: March 17 - 23, 2021
+
 **Delivery date**: March 23, 2021
+
 **Goal**: Run agent in Root Domain Details page. Subdomain Details page
 
 ### Pre-planned Tickets
@@ -76,7 +80,9 @@ TBD
 
 
 ## Week 4: March 24 - 31, 2021
+
 **Delivery date**: March 31, 2021
+
 **Goal**: Pipelines list, create/delete a pipeline
 
 ### Pre-planned Tickets
