@@ -35,30 +35,31 @@
 ### Week 1 Planning and Execution
 [Targets - Pipeline - Week 1.docx](https://github.com/reconness/reconness-frontend/files/6073528/Targets.-.Pipeline.-.Week.1.docx)
 
-## Week 2: March 10 - 16, 2021
-**Delivery date**: March 16, 2021
+## Week 2: March 12 - 19, 2021
+**Delivery date**: March 19, 2021
+
 **Goal**: Root Domain Details page. Subdomain Details page
 
 ### Pre-planned Tickets
 
-1. Search and filter subdomains in root domain details page - https://github.com/reconness/reconness-frontend/issues/57
-2. Edit list in Root Domain Details page - https://github.com/reconness/reconness-frontend/issues/135
-3. Agents list in root domain details page - https://github.com/reconness/reconness-frontend/issues/61
+1. Add subdomain - https://github.com/reconness/reconness-frontend/issues/56
+2. Search and filter subdomains in root domain details page - https://github.com/reconness/reconness-frontend/issues/57
+3. Edit list in Root Domain Details page - https://github.com/reconness/reconness-frontend/issues/135
 4. Subdomain details page - https://github.com/reconness/reconness-frontend/issues/59
-5. Breadcrumb in Target section - https://github.com/reconness/reconness-frontend/issues/54
-6. Comments in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/141
-7. Delete subdomain in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/133
+5. Comments in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/141
+6. Delete subdomain in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/133
+7. Agents list in root domain details page - https://github.com/reconness/reconness-frontend/issues/61
 8. Update dependency node-sass to v5 - https://github.com/reconness/reconness-frontend/issues/75
 9. Update dependency bootstrap to v4.6.0 - https://github.com/reconness/reconness-frontend/issues/86
-10.Update dependency material-icons to v0.5.3 - https://github.com/reconness/reconness-frontend/issues/87
-11. Update dependency primevue to v3.2.4 - https://github.com/reconness/reconness-frontend/issues/92 
+10. Update dependency eslint to v7 - https://github.com/reconness/reconness-frontend/issues/74
+
 
 ### Week 2 Planning and Execution
-TBD
+[Targets - Pipeline - Week 2.docx](https://github.com/reconness/reconness-frontend/files/6134212/Targets.-.Pipeline.-.Week.2.docx)
 
-## Week 3: March 17 - 23, 2021
+## Week 3: March 19 - 26, 2021
 
-**Delivery date**: March 23, 2021
+**Delivery date**: March 26, 2021
 
 **Goal**: Run agent in Root Domain Details page. Subdomain Details page
 
@@ -72,16 +73,18 @@ TBD
 6. Directories list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/140
 7. Open ports list in Subdomains Details page - https://github.com/reconness/reconness-frontend/issues/137
 8. Update dependency vue3-apexcharts to v1.2.1 - https://github.com/reconness/reconness-frontend/issues/98
-9. Update dependency eslint to v7 - https://github.com/reconness/reconness-frontend/issues/74
+9. Breadcrumb in Target section - https://github.com/reconness/reconness-frontend/issues/54
+10.Update dependency material-icons to v0.5.3 - https://github.com/reconness/reconness-frontend/issues/87
+11. Update dependency primevue to v3.2.4 - https://github.com/reconness/reconness-frontend/issues/92
 
 
 ### Week 3 Planning and Execution
 TBD
 
 
-## Week 4: March 24 - 31, 2021
+## Week 4: March 26 - April 2, 2021
 
-**Delivery date**: March 31, 2021
+**Delivery date**: April 2, 2021
 
 **Goal**: Pipelines list, create/delete a pipeline
 
