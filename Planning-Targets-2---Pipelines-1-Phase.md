@@ -42,20 +42,21 @@
 
 ### Pre-planned Tickets
 
-1. Add subdomain - https://github.com/reconness/reconness-frontend/issues/56
-2. Search and filter subdomains in root domain details page - https://github.com/reconness/reconness-frontend/issues/57
-3. Edit list in Root Domain Details page - https://github.com/reconness/reconness-frontend/issues/135
-4. Subdomain details page - https://github.com/reconness/reconness-frontend/issues/59
-5. Comments in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/141
-6. Delete subdomain in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/133
-7. Agents list in root domain details page - https://github.com/reconness/reconness-frontend/issues/61
-8. Update dependency node-sass to v5 - https://github.com/reconness/reconness-frontend/issues/75
-9. Update dependency bootstrap to v4.6.0 - https://github.com/reconness/reconness-frontend/issues/86
-10. Update dependency eslint to v7 - https://github.com/reconness/reconness-frontend/issues/74
+1. Apply the following validation rule in Add subdomains popup #165 - BUG
+2. Changes in Create/New Target popup #125 - PENDING FUNCTIONALITIES
+3. Search and filter subdomains in root domain details page - https://github.com/reconness/reconness-frontend/issues/57
+4. Edit list in Root Domain Details page - https://github.com/reconness/reconness-frontend/issues/135
+5. Subdomain details page - https://github.com/reconness/reconness-frontend/issues/59
+6. Comments in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/141
+7. Delete subdomain in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/133
+8. Agents list in root domain details page - https://github.com/reconness/reconness-frontend/issues/61
+9. Update dependency node-sass to v5 - https://github.com/reconness/reconness-frontend/issues/75
+10. Update dependency bootstrap to v4.6.0 - https://github.com/reconness/reconness-frontend/issues/86
+11. Update dependency eslint to v7 - https://github.com/reconness/reconness-frontend/issues/74
 
 
 ### Week 2 Planning and Execution
-[Targets - Pipeline - Week 2.docx](https://github.com/reconness/reconness-frontend/files/6134212/Targets.-.Pipeline.-.Week.2.docx)
+[Targets - Pipeline - Week 2.docx](https://github.com/reconness/reconness-frontend/files/6135634/Targets.-.Pipeline.-.Week.2.docx)
 
 ## Week 3: March 19 - 26, 2021
 
