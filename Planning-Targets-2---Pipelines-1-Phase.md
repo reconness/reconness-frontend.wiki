@@ -58,7 +58,7 @@
 ### Week 2 Planning and Execution
 [Targets - Pipeline - Week 2.docx](https://github.com/reconness/reconness-frontend/files/6135634/Targets.-.Pipeline.-.Week.2.docx)
 
-## Week 3: March 19 - 26, 2021
+## Week 3: March 20 - 26, 2021
 
 **Delivery date**: March 26, 2021
 
@@ -66,21 +66,22 @@
 
 ### Pre-planned Tickets
 
-1. Bugs fixing (if possible)
+1. Subdomain details page - https://github.com/reconness/reconness-frontend/issues/59
 2. Run agent in root domain - https://github.com/reconness/reconness-frontend/issues/89
 3. Agents list in subdomain details page - https://github.com/reconness/reconness-frontend/issues/136
-4. Run Agent in Subdomains Details page - https://github.com/reconness/reconness-frontend/issues/138
-5. Services list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/139
-6. Directories list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/140
-7. Open ports list in Subdomains Details page - https://github.com/reconness/reconness-frontend/issues/137
-8. Update dependency vue3-apexcharts to v1.2.1 - https://github.com/reconness/reconness-frontend/issues/98
-9. Breadcrumb in Target section - https://github.com/reconness/reconness-frontend/issues/54
-10.Update dependency material-icons to v0.5.3 - https://github.com/reconness/reconness-frontend/issues/87
-11. Update dependency primevue to v3.2.4 - https://github.com/reconness/reconness-frontend/issues/92
+4. Services list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/139
+5. Directories list in Subdomain Details page - https://github.com/reconness/reconness-frontend/issues/140
+6. Open ports list in Subdomains Details page - https://github.com/reconness/reconness-frontend/issues/137
+7. Breadcrumb in Target section - https://github.com/reconness/reconness-frontend/issues/54
+8. Update dependency material-icons to v0.5.3 - https://github.com/reconness/reconness-frontend/issues/87
+9. Missing Remove buttons in Add Subdomain popup #163 - BUG
+10. Remove word "cb8e0" in subdomains list, Root Domain Details page #166 - BUG
+11. In Subdomains tab title, the total of subdomains needs to be updated after any action #164 - BUG
+12. Misaligned HTTP icon style in subdomains list #167 - BUG
 
 
 ### Week 3 Planning and Execution
-TBD
+[Targets - Pipeline - Week 3.docx](https://github.com/reconness/reconness-frontend/files/6176220/Targets.-.Pipeline.-.Week.3.docx)
 
 
 ## Week 4: March 26 - April 2, 2021
