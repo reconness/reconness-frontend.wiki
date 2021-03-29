@@ -88,19 +88,25 @@
 
 **Delivery date**: April 2, 2021
 
-**Goal**: Pipelines list, create/delete a pipeline
+**Goal**: Pipelines section. Bugs fixing
 
 ### Pre-planned Tickets
 
-1. Bugs fixing (if possible)
-2. Pipelines list, mosaic view - https://github.com/reconness/reconness-frontend/issues/142
-3. Pipelines list, List view - https://github.com/reconness/reconness-frontend/issues/143
-4. Pipeline list: Sort by https://github.com/reconness/reconness-frontend/issues/155
-5. Delete multiple pipelines https://github.com/reconness/reconness-frontend/issues/156
-6. Create pipeline https://github.com/reconness/reconness-frontend/issues/144
-7. Create Pipeline: Settings https://github.com/reconness/reconness-frontend/issues/145
-8. Pipeline Settings https://github.com/reconness/reconness-frontend/issues/150
-9. Delete pipeline https://github.com/reconness/reconness-frontend/issues/157
+1. Run agent in root domain #89
+2. Run Agent in Subdomains Details page #138
+3. Open ports list in Subdomains Details page #137
+4. Comment added to a subdomain appear in its root domain and in every subdomain #187 - BUG. Priority High. Severity Critical
+5. In Add subdomain popup, appear an error if user hits Enter after entering a subdomain URL #173 - BUG. Priority High. Severity Major
+6. The newly added subdomains do not appear in the list of subdomains to be deleted #175 - BUG. Priority High. Severity Major
+7. In Add subdomains popup, there is no validation in the new row added and the system allows to insert an empty subdomain #182 - BUG. Priority Medium. Severity Major
+8. Subdomains list, can not select all elements when the list is in edit mode #185 - BUG. Priority Medium. Severity Major
+9. Wrong URL in newly created subdomains #183 - BUG. Priority Medium. Severity Major
+10. Create Target popup - Root domain URL with HTTP or HTTPS protocol are invalid #170 - BUG. Priority Medium. Severity Minor
+11. Searching by Agents is causing issues #193 - BUG. Priority Medium. Severity Minor
+12. Issues in Agents tab, Root Domain details page and in Subdomain details page #184 - BUG. Priority Medium. Severity Minor
+13. Missing Remove buttons in Add Subdomain popup #163 - BUG. Priority Medium. Severity Minor
+14. The header row moves when expanding the Comments sliders in a Subdomain Details page #186 - BUG. Priority Low. Severity Minor
+15. Update dependency material-icons to v0.5.3 #87
 
 ### Week 4 Planning and Execution
-TBD
+[Targets - Pipeline - Week 4.docx](https://github.com/reconness/reconness-frontend/files/6223516/Targets.-.Pipeline.-.Week.4.docx)
