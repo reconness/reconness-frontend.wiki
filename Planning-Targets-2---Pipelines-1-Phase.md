@@ -1,6 +1,6 @@
 # General Information
 
-**Goal**: Root Domain Details page. Subdomain details page. Pipelines list, create/delete a pipeline
+**Goal**: Root Domain Details page. Subdomain details page. Pipelines list
 
 **Start date**: March 1, 2021
 
@@ -107,6 +107,12 @@
 13. Missing Remove buttons in Add Subdomain popup #163 - BUG. Priority Medium. Severity Minor
 14. The header row moves when expanding the Comments sliders in a Subdomain Details page #186 - BUG. Priority Low. Severity Minor
 15. Update dependency material-icons to v0.5.3 #87
+16. Pipelines list, Mosaic view #142
+17. Pipelines list, List view #143
+18. Pipeline list: Sort by #155
+19. Delete multiple pipelines #156
 
 ### Week 4 Planning and Execution
 [Targets - Pipeline - Week 4.docx](https://github.com/reconness/reconness-frontend/files/6223516/Targets.-.Pipeline.-.Week.4.docx)
+
+[Targets - Pipeline - Week 4 - 1.docx](https://github.com/reconness/reconness-frontend/files/6234514/Targets.-.Pipeline.-.Week.4.-.1.docx)
