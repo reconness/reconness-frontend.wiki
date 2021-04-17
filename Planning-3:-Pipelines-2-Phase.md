@@ -13,9 +13,9 @@
 
 
 # Planning
-## Week 1: April 6 - 13, 2021
+## Week 1: April 6 - 17, 2021
 
-**Delivery date**: April 13, 2021
+**Delivery date**: April 17, 2021
 
 **Goal**: Create pipeline. Bugs fixing
 
@@ -35,18 +35,28 @@
 ### Week 1 Planning and Execution
 [Pipelines - Week 1.docx](https://github.com/reconness/reconness-frontend/files/6262280/Pipelines.-.Week.1.docx)
 
-## Week 2: April 14 - 20, 2021
-**Delivery date**: April 20, 2021
+## Week 2: April 17  - 25, 2021
 
-**Goal**: TBD
+**Goal**: Create pipeline. Pipeline Details page. Settings section. Bugs fixing
 
 ### Pre-planned Tickets
 
-TBD
-
+1. Create Pipeline: Settings #145
+2. Create pipeline: Settings -Schedule section #218
+3. Create pipeline: Settings - Location section #219
+4. Pipeline Details #146
+5. Pipeline Details page: Settings #150
+6. Pipeline Details: Edit Agent List #220
+7. Pipeline edit: Agents section #147
+8. Errors in Add subdomain popup with validation messages #211 - Bug
+9. In Root Domain Details page, after adding new subdomains, the creation date of the new subdomains has an incorrect format #199 - Bug
+10. Add error message in URL validation, New/Edit target popup #205
+11. Update dependency primevue to v3.2.4 #92 - Package upgrade
+12. Settings #36
 
 ### Week 2 Planning and Execution
-TBD
+[Pipelines - Week 2.docx](https://github.com/reconness/reconness-frontend/files/6328677/Pipelines.-.Week.2.docx)
+
 
 ## Week 3: April 21 - 27, 2021
 
