@@ -35,7 +35,7 @@
 ### Week 1 Planning and Execution
 [Pipelines - Week 1.docx](https://github.com/reconness/reconness-frontend/files/6262280/Pipelines.-.Week.1.docx)
 
-## Week 2: April 17  - 25, 2021
+## Week 2: April 17  - 27, 2021
 
 **Goal**: Create pipeline. Pipeline Details page. Settings section. Bugs fixing
 
@@ -58,24 +58,34 @@
 [Pipelines - Week 2.docx](https://github.com/reconness/reconness-frontend/files/6328677/Pipelines.-.Week.2.docx)
 
 
-## Week 3: April 21 - 27, 2021
+## Week 3: April 27 - May 4, 2021
 
-**Delivery date**: April 27, 2021
+**Delivery date**: May 4, 2021
 
-**Goal**: TBD
+**Goal**: Pipeline Details page. Settings section. Bugs fixing
 
 ### Pre-planned Tickets
 
-TBD
+1. Pipeline Details page: Workflow section layout #148
+2. Pipeline Details page: Workflow section - Remove Agent Item from workflow #231
+3. Pipeline Details page: Workflow section - Insert/Add agent item to workflow #232
+4. Pipeline Details page: Workflow section - Agent configuration #152
+5. Changes in create pipeline wizard #226
+6. Issues while trying to run agents in parallel #217 - Bug
+7. While creating new subdomains, validate that the names are unique #181 - Bug
+8. An error appear in the console and the Comments section can't be opened in the Target Details page #229 - Bug
+9. Clicking on Deselect All is throwing an error and is not working #228 - Bug
+10. User menu #38
+11. Update dependency material-icons to v0.6.1 #87 - Package upgrade
 
 
 ### Week 3 Planning and Execution
 TBD
 
 
-## Week 4: April 28 - May 4, 2021
+## Week 4: May 4 - 11, 2021
 
-**Delivery date**: May 4, 2021
+**Delivery date**: May 11, 2021
 
 **Goal**: TBD
 
