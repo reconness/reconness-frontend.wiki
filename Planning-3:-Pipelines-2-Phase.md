@@ -82,16 +82,26 @@
 ### Week 3 Planning and Execution
 TBD
 
+## Week 4: May 9 - 16, 2021
 
-## Week 4: May 4 - 11, 2021
-
-**Delivery date**: May 11, 2021
-
-**Goal**: TBD
-
+**Goal**: Finish second part of pipelines. Bugs fixing
 ### Pre-planned Tickets
 
-TBD
+1. Create pipeline: Settings - Location section #219
+2. Pipeline Details page: Workflow section - Agent configuration #152
+3. Pipeline Details page: Settings #150
+4. Changes in create pipeline wizard #226
+5. Pipeline Details page: Workflow section layout #148
+6. Pipeline Details page: Workflow section - Insert/Add agent item to workflow #232
+7. Pipeline Details page: Workflow section - Remove Agent Item from workflow #231
+8. Add error message in URL validation, New/Edit target popup #205
+9. Settings #36
+10. User menu #38
+11. Pipeline settings bugs #239 - BUG
+12. Issues while trying to run agents in parallel #217 - BUG
+13. While creating new subdomains, validate that the names are unique #181 - BUG
+14. An error appear in the console and the Comments section can't be opened in the Target Details page #229 - BUG
+15. In Add Subdomains popup, after typed a subdomain name and hit enter, a new row is added but the cursor is still in the previous row #198 - BUG
 
 ### Week 4 Planning and Execution
-TBD
+[Pipelines - Week 4.docx](https://github.com/reconness/reconness-frontend/files/6448399/Pipelines.-.Week.4.docx)
